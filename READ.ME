@@ -1,0 +1,30 @@
+Recipe Chatbot (Local LLM Integration Project)
+This project is a Recipe Chatbot powered by a locally hosted LLM (Large Language Model) using
+Ollama and a custom dataset of recipes. It enables users to query recipes, get cooking instructions,
+and generate personalized meal suggestions through a conversational interface.
+------------------------------------------------------------- SETUP INSTRUCTIONS
+1. Clone the Repository: git clone https://github.com/your-username/recipe-chatbot.git cd
+recipe-chatbot
+2. Create a Virtual Environment: python -m venv venv
+3. Activate the Environment: Windows: venv\Scripts\activate macOS/Linux: source
+venv/bin/activate
+4. Install Dependencies: pip install -r requirements.txt
+------------------------------------------------------------- LLM SETUP (Ollama)
+1. Install Ollama: Download and install from https://ollama.ai/download
+2. Verify Installation: ollama --version
+3. Pull the Model: ollama pull llama3.2:1b
+4. Run Ollama Server: ollama serve
+------------------------------------------------------------- HOW TO RUN THE PROJECT
+Option 1: Run in CLI Mode python app.py
+Option 2: Run Web Interface python main.py Then open http://127.0.0.1:5000
+------------------------------------------------------------- SAMPLE INPUT AND EXPECTED OUTPUT
+Input: User: Tell me an easy recipe with eggs and bread.
+Expected Output: Chatbot: You can make Egg Bread Toast! Ingredients: - 2 eggs - 2 slices of bread
+- Salt and pepper - Butter or oil
+Steps: 1. Beat the eggs with salt and pepper. 2. Dip bread slices in the egg mixture. 3. Toast on a
+pan with butter until golden brown. Enjoy your quick snack!
+------------------------------------------------------------- TROUBLESHOOTING
+- 'ollama' is not recognized → Add Ollama to PATH and restart terminal. - Model not found (404) →
+Use valid model name. - Server connection refused → Ensure 'ollama serve' is running.
+------------------------------------------------------------- LICENSE This project is licensed under the MIT
+License.

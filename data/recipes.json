@@ -1,0 +1,89 @@
+[{
+        "name": "Pasta Alfredo",
+        "ingredients": [
+            "200g pasta",
+            "1 cup fresh cream",
+            "2 tbsp butter",
+            "1/2 cup grated parmesan cheese",
+            "Salt and pepper to taste"
+        ],
+        "steps": [
+            "Boil pasta until soft and drain.",
+            "Melt butter in a pan and add fresh cream.",
+            "Mix in parmesan cheese and season with salt and pepper.",
+            "Add boiled pasta, mix well, and serve hot."
+        ],
+        "category": "Italian"
+    },
+    {
+        "name": "Paneer Butter Masala",
+        "ingredients": [
+            "200g paneer cubes",
+            "2 tomatoes (pureed)",
+            "1 onion (finely chopped)",
+            "2 tbsp butter",
+            "1 tsp garam masala",
+            "1/2 cup cream",
+            "Salt to taste"
+        ],
+        "steps": [
+            "Heat butter in a pan and sauté onions until golden.",
+            "Add tomato puree and cook until the oil separates.",
+            "Add garam masala and salt.",
+            "Add paneer cubes and cream, mix well, and simmer for 5 minutes."
+        ],
+        "category": "Indian"
+    },
+    {
+        "name": "Chocolate Cake",
+        "ingredients": [
+            "1 cup all-purpose flour",
+            "1 cup sugar",
+            "1/2 cup cocoa powder",
+            "1/2 cup butter",
+            "2 eggs",
+            "1 tsp baking powder",
+            "1/2 cup milk"
+        ],
+        "steps": [
+            "Preheat oven to 180°C.",
+            "Mix dry ingredients together in a bowl.",
+            "Add butter, eggs, and milk. Mix until smooth.",
+            "Pour into a greased baking pan and bake for 30–35 minutes."
+        ],
+        "category": "Dessert"
+    },
+    {
+        "name": "Vegetable Fried Rice",
+        "ingredients": [
+            "2 cups cooked rice",
+            "1/2 cup chopped carrots",
+            "1/2 cup peas",
+            "1/2 cup chopped capsicum",
+            "2 tbsp soy sauce",
+            "Salt and pepper to taste"
+        ],
+        "steps": [
+            "Heat oil in a wok and add vegetables.",
+            "Stir-fry for 2–3 minutes.",
+            "Add rice, soy sauce, salt, and pepper.",
+            "Mix well and serve hot."
+        ],
+        "category": "Asian"
+    },
+    {
+        "name": "Mango Smoothie",
+        "ingredients": [
+            "1 ripe mango (peeled and chopped)",
+            "1 cup milk",
+            "1 tbsp honey",
+            "Ice cubes (optional)"
+        ],
+        "steps": [
+            "Add mango, milk, honey, and ice cubes to a blender.",
+            "Blend until smooth.",
+            "Pour into a glass and serve chilled."
+        ],
+        "category": "Beverage"
+    }
+]
